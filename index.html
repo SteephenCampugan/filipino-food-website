@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pagkain ni Pen</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Pagkain ni <span>Pen</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#foods">Our Foods</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">DISCOVER OF MY TASTE IN THE PHILIPPINES</p>
+
+            <h1>Experience the Best of Filipino Cuisine</h1>
+
+            <p>
+                Enjoy the rich flavors, delicious dishes, and unique
+                traditions of Filipino food. Discover your next favorite
+                meal with Pagkaing Pinoy!
+            </p>
+
+            <a href="#foods" class="hero-btn">Explore Our Foods</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="section-heading">
+            <p>ABOUT US</p>
+            <h2>My Taste in Filipino Food</h2>
+        </div>
+
+        <div class="about-content">
+            <p>
+                Welcome to Pagkain ni Pen! We are a Filipino food promotion
+                website dedicated to showcasing the delicious and
+                traditional dishes of the Philippines. Our goal is to
+                introduce Filipino cuisine through its unique flavors,
+                ingredients, and cultural traditions. From savory meals
+                to sweet delicacies, we celebrate the taste of the
+                Philippines in every bite.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOD PROMOTION SECTION -->
+    <section class="foods" id="foods">
+
+        <div class="section-heading">
+            <p>OUR SPECIALTIES</p>
+            <h2>Discover Our Filipino Foods</h2>
+            <span>Delicious flavors. Authentic Filipino tradition.</span>
+        </div>
+
+        <div class="food-container">
+
+            <!-- FOOD 1: PORK SISIG -->
+            <div class="food-card">
+                <img src="sisig.jpg" alt="Filipino Pork Sisig">
+
+                <div class="food-info">
+                    <h3>Pork Sisig</h3>
+
+                    <p>
+                        Experience the sizzling goodness of authentic
+                        Filipino Pork Sisig! Enjoy flavorful chopped
+                        pork mixed with onions, spices, and a refreshing
+                        touch of calamansi. A perfect dish for anyone
+                        craving a Filipino favorite!
+                    </p>
+
+
+                    <button onclick="showFood('Pork Sisig')">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <!-- FOOD 2: LUMPIANG SHANGHAI -->
+            <div class="food-card">
+                <img src="lumpia.jpg" alt="Lumpiang Shanghai">
+
+                <div class="food-info">
+                    <h3>Lumpiang Shanghai</h3>
+
+                    <p>
+                        Make every occasion more delicious with our
+                        crispy and golden Lumpiang Shanghai! Filled
+                        with tasty seasoned meat and wrapped in a
+                        crunchy golden wrapper. A Filipino favorite
+                        you won't want to miss!
+                    </p>
+
+
+                    <button onclick="showFood('Lumpiang Shanghai')">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <!-- FOOD 3: LECHON -->
+            <div class="food-card">
+                <img src="lechon.jpg" alt="Filipino Lechon">
+
+                <div class="food-info">
+                    <h3>Lechon</h3>
+
+                    <p>
+                        Celebrate the rich taste of Filipino tradition
+                        with our delicious Lechon! Enjoy its beautifully
+                        roasted skin and flavorful, tender meat.
+                        Perfect for celebrations and family gatherings!
+                    </p>
+
+
+                    <button onclick="showFood('Lechon')">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <!-- FOOD 4: NILAGANG BAKA -->
+            <div class="food-card">
+                <img src="nilaga.jpg" alt="Nilagang Baka">
+
+                <div class="food-info">
+                    <h3>Nilagang Baka</h3>
+
+                    <p>
+                        Warm your heart with a comforting bowl of
+                        Nilagang Baka! Enjoy tender beef simmered
+                        in a savory broth with fresh vegetables,
+                        potatoes, and corn. A satisfying Filipino classic!
+                    </p>
+
+
+                    <button onclick="showFood('Nilagang Baka')">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+            <!-- FOOD 5: BIKO -->
+            <div class="food-card">
+                <img src="biko.jpg" alt="Filipino Biko">
+
+                <div class="food-info">
+                    <h3>Biko</h3>
+
+                    <p>
+                        Treat yourself to the sweet taste of Filipino
+                        tradition with our delicious Biko! Made with
+                        sticky rice, creamy coconut milk, and rich
+                        brown sugar. The perfect Filipino sweet treat!
+                    </p>
+
+
+                    <button onclick="showFood('Biko')">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROMOTIONAL BANNER -->
+    <section class="promo">
+        <h2>Celebrate the Flavor of the Philippines!</h2>
+
+        <p>
+            Every Filipino dish tells a story. Discover the flavors
+            that bring families and traditions together.
+        </p>
+
+        <a href="#foods" class="hero-btn">Explore My Menu</a>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+        </div>
+
+        <p>Thank you for visiting Pagkain ni Pen!</p>
+        <p>Location: Philippines</p>
+        <p>Email: PagkainniPen@gmail.com</p>
+
+        <a href="mailto:PagkainniPen@gmail.com" class="contact-btn">
+            Send Us an Email
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>PAGKAIN NI <span>PEN</span></h3>
+
+        <p>
+            Discover the Flavor, Celebrate the Tradition.
+        </p>
+
+        <p>
+            &copy; 2026 PAGKAIN NI PEN. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- FOOD DETAILS MODAL -->
+    <div class="modal" id="foodModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal"
+                    aria-label="Close">&times;</button>
+
+            <h2 id="modalTitle">Food Name</h2>
+            <p id="modalDescription">Food description</p>
+            <button class="modal-close" id="modalOkay">Close</button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+</html>
